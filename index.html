@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="my">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f6f2e9">
+    <meta name="description" content="မောင်သီဟနှင့် မေသွန်းရတီတို့၏ မင်္ဂလာပွဲသို့ ကြွရောက်ချီးမြှင့်ပါရန် ဖိတ်ကြားအပ်ပါသည်။">
+    <title>မောင်သီဟ နှင့် မေသွန်းရတီ — မင်္ဂလာဖိတ်စာ</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Myanmar:wght@400;500;600;700&family=Noto+Serif+Myanmar:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <script src="assets/js/script.js" defer></script>
+  </head>
+  <body class="invitation-closed">
+    <header class="site-header">
+      <a class="wordmark" href="#home" aria-label="မင်္ဂလာဖိတ်စာ မူလစာမျက်နှာ">သီဟ <span>×</span> သွန်း</a>
+      <button class="menu-toggle" type="button" aria-label="လမ်းညွှန်မီနူး ဖွင့်ရန်" aria-expanded="false" aria-controls="main-nav">
+        <span></span><span></span>
+      </button>
+      <nav class="main-nav" id="main-nav" aria-label="အဓိကလမ်းညွှန်">
+        <a href="#story">ကျွန်ုပ်တို့အကြောင်း</a>
+        <a href="#details">မင်္ဂလာအစီအစဉ်</a>
+        <a href="#travel">ခရီးလမ်းညွှန်</a>
+        <a href="responses.html">ပြန်ကြားချက်များ</a>
+        <a class="nav-rsvp" href="#rsvp">တက်ရောက်ရန် ပြန်ကြားပါ <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="invitation-intro" aria-labelledby="intro-title">
+        <div class="folio" id="invitation-folio">
+          <div class="folio-book">
+            <div class="folio-interior" aria-hidden="true">
+              <p class="eyebrow">အချစ်ရဆုံး မိသားစုနှင့် မိတ်ဆွေများသို့</p>
+              <span class="intro-ornament" aria-hidden="true">❧</span>
+              <h2>မေတ္တာဖြင့်<br>ဖိတ်ကြားအပ်ပါသည်</h2>
+              <p class="intro-names">မောင်သီဟ <span aria-label="နှင့်">နှင့်</span> မေသွန်းရတီ</p>
+              <span class="intro-rule" aria-hidden="true"><span>✦</span></span>
+              <p class="intro-date">၂၀၂၇ ခုနှစ်၊ မေလ ၂၂ ရက်<br>ညနေ ၅ နာရီ · အင်းလျားကန်၊ ရန်ကုန်</p>
+            </div>
+            <div class="folio-cover">
+              <div class="folio-cover-copy">
+                <p class="eyebrow">မင်္ဂလာဖိတ်စာ</p>
+                <h1 id="intro-title">မေတ္တာဖြင့်<br>ဖိတ်ကြားအပ်ပါသည်</h1>
+                <p class="intro-names">မောင်သီဟ <span aria-label="နှင့်">နှင့်</span> မေသွန်းရတီ</p>
+                <p class="folio-date">၂၀၂၇ · ရန်ကုန်မြို့</p>
+              </div>
+              <div class="folio-ribbon" aria-hidden="true"></div>
+              <button class="folio-bow" id="open-invitation" type="button" aria-label="ဖဲကြိုးကို ဖြည်ပြီး ဖိတ်စာဖွင့်ရန်" aria-controls="home">
+                <span class="folio-bow-loop folio-bow-loop-left"></span>
+                <span class="folio-bow-loop folio-bow-loop-right"></span>
+                <span class="folio-bow-knot"></span>
+              </button>
+            </div>
+          </div>
+        </div>
+        <p class="intro-hint" id="invitation-status" role="status" aria-live="polite">အလယ်ရှိ ဖဲကြိုးကို နှိပ်၍ ဖိတ်စာကို ဖွင့်ပါ</p>
+      </section>
+
+      <section class="hero" id="home" aria-labelledby="hero-title">
+        <div class="hero-content">
+          <p class="eyebrow hero-eyebrow">၂၀၂၇ · ရန်ကုန်မြို့</p>
+          <p class="hero-kicker">မိသားစုနှစ်ဖက်မှ လှိုက်လှဲစွာ ဖိတ်ကြားအပ်ပါသည်</p>
+          <h1 id="hero-title" tabindex="-1"><span class="couple-name">မောင်သီဟ</span><span class="couple-heart" aria-label="နှင့်">✦</span><span class="couple-name">မေသွန်းရတီ</span></h1>
+          <p class="hero-subtitle">အချစ်၊ မိသားစုနှင့်<br>အမှတ်တရများအတွက်</p>
+          <p class="hero-date">၂၀၂၇ ခုနှစ်၊ မေလ ၂၂ ရက်၊ စနေနေ့</p>
+          <a class="button button-light" href="#rsvp">တက်ရောက်မည်ကို ပြန်ကြားရန် <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="hero-visual">
+          <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="မင်္ဂလာနေ့တွင် ပျော်ရွှင်နေသော စုံတွဲ">
+          <div class="hero-sticker" aria-label="မေလ ၂၂ ရက်၊ ညနေ ၅ နာရီ"><span>မေ</span><strong>၂၂</strong><span>ညနေ ၅ နာရီ</span></div>
+        </div>
+        <a class="scroll-cue" href="#welcome"><span aria-hidden="true">↓</span> အောက်သို့ ဆက်ကြည့်ရန်</a>
+      </section>
+
+      <section class="welcome section-pad" id="welcome">
+        <p class="eyebrow">အချစ်ရဆုံး မိသားစုနှင့် မိတ်ဆွေများသို့</p>
+        <h2>အမှတ်တရညနေခင်းကို<br><em>အတူဖန်တီးကြပါစို့</em></h2>
+        <p class="intro-copy">နွေးထွေးသော ညနေခင်းတစ်ခုတွင် ကျွန်ုပ်တို့၏ ဘဝခရီးသစ်ကို စတင်တော့မည်ဖြစ်ပါသည်။ မင်္ဂလာနေ့လေးတွင် ချစ်ခင်ရသူများနှင့်အတူ ရယ်မောပျော်ရွှင်ဖို့ မျှော်လင့်နေပါသည်။</p>
+        <div class="countdown" aria-label="မင်္ဂလာပွဲကျင်းပရန် ကျန်ရှိသည့်အချိန်">
+          <div class="countdown-item"><span class="count-number" id="days">—</span><span class="count-label">ရက်</span></div>
+          <div class="countdown-item"><span class="count-number" id="hours">—</span><span class="count-label">နာရီ</span></div>
+          <div class="countdown-item"><span class="count-number" id="minutes">—</span><span class="count-label">မိနစ်</span></div>
+          <div class="countdown-item"><span class="count-number" id="seconds">—</span><span class="count-label">စက္ကန့်</span></div>
+        </div>
+        <p class="countdown-caption" id="countdown-caption">မင်္ဂလာနေ့လေးကို စောင့်မျှော်နေပါသည်</p>
+      </section>
+
+      <section class="story section-pad" id="story">
+        <div class="story-image image-frame story-carousel" id="story-carousel" role="region" aria-roledescription="carousel" aria-label="မင်္ဂလာအမှတ်တရ ဓာတ်ပုံများ">
+          <div class="story-slides">
+            <div class="story-slide" data-story-slide role="group" aria-roledescription="slide">
+              <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="ပန်းများဖြင့် အလှဆင်ထားသော ဥယျာဉ်မင်္ဂလာပွဲ">
+            </div>
+            <div class="story-slide" data-story-slide role="group" aria-roledescription="slide" hidden>
+              <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="မင်္ဂလာပွဲနေ့တွင် အတူပျော်ရွှင်နေသော စုံတွဲ">
+            </div>
+            <div class="story-slide" data-story-slide role="group" aria-roledescription="slide" hidden>
+              <img src="https://images.unsplash.com/photo-1532712938310-34cb3982ef74?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="ညနေခင်း မင်္ဂလာအခမ်းအနားအလှဆင်မှု">
+            </div>
+            <div class="story-slide" data-story-slide role="group" aria-roledescription="slide" hidden>
+              <img src="https://images.unsplash.com/photo-1519225421980-888cb0f5aaca?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="ပန်းများနှင့် ဖယောင်းတိုင်များဖြင့် ပြင်ဆင်ထားသော စားပွဲ">
+            </div>
+          </div>
+          <span class="image-caption">နှလုံးသားထဲက အမှတ်တရများ</span>
+        </div>
+        <div class="story-copy">
+          <p class="eyebrow">ကျွန်ုပ်တို့၏ ဇာတ်လမ်း</p>
+          <h2>တွေ့ဆုံခြင်းမှ<br><em>အတူလက်တွဲခြင်းဆီသို့</em></h2>
+          <p>မိတ်ဆွေများ၏ မိတ်ဆက်ပေးမှုမှတစ်ဆင့် စတင်ခဲ့သော ကျွန်ုပ်တို့၏ ခင်မင်မှုသည် အချိန်ကြာလာသည်နှင့်အမျှ ပိုမိုနက်ရှိုင်းလာခဲ့ပါသည်။</p>
+          <p>ယခုအခါ မိသားစုနှစ်ဖက်၏ ကောင်းချီးမင်္ဂလာနှင့်အတူ ဘဝခရီးသစ်ကို လက်တွဲစတင်ပါတော့မည်။ ထိုနေ့လေးကို သင်တို့နှင့်အတူ မျှဝေလိုပါသည်။</p>
+          <p class="signature">မေတ္တာဖြင့်၊ မောင်သီဟ <span class="couple-heart" aria-label="နှင့်">✦</span> မေသွန်းရတီ</p>
+        </div>
+      </section>
+
+      <section class="details section-pad" id="details">
+        <div class="section-heading">
+          <p class="eyebrow">ညနေခင်း၏ အစီအစဉ်</p>
+          <h2>မင်္ဂလာနေ့ <em>အချိန်ဇယား</em></h2>
+          <p>နွေးထွေးပျော်ရွှင်သော ညနေခင်းလေးတွင် အတူဆုံတွေ့ကြပါစို့။</p>
+        </div>
+        <div class="detail-grid">
+          <article class="detail-card">
+            <span class="detail-icon" aria-hidden="true">၀၁</span>
+            <p class="eyebrow">ကြိုဆိုနှုတ်ဆက်ခြင်း</p>
+            <h3>ဧည့်သည်များ ရောက်ရှိခြင်း</h3>
+            <p>Inya Lake Hotel<br>ရန်ကုန်မြို့</p>
+            <p class="detail-time">ညနေ ၄ နာရီမှ</p>
+          </article>
+          <article class="detail-card">
+            <span class="detail-icon" aria-hidden="true">၀၂</span>
+            <p class="eyebrow">မင်္ဂလာအခမ်းအနား</p>
+            <h3>လက်ထပ်ကတိပြုခြင်း</h3>
+            <p>မိသားစု၊ မိတ်ဆွေများ၏ ရှေ့မှောက်တွင်</p>
+            <p class="detail-time">ညနေ ၅ နာရီ</p>
+          </article>
+          <article class="detail-card">
+            <span class="detail-icon" aria-hidden="true">၀၃</span>
+            <p class="eyebrow">ညစာစားပွဲ</p>
+            <h3>အတူတကွ ဧည့်ခံခြင်း</h3>
+            <p>ညစာစားပွဲ၊ ဧည့်ခံခြင်းနှင့် အမှတ်တရဓာတ်ပုံများ</p>
+            <p class="detail-time">ညနေ ၆ နာရီမှ</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="quote-band" aria-label="မင်္ဂလာဆုမွန်">
+        <span class="quote-mark" aria-hidden="true">“</span>
+        <blockquote>အချစ်ဆိုသည်မှာ<br>နေ့စဉ်နေ့တိုင်း အတူရွေးချယ်ခြင်းဖြစ်သည်</blockquote>
+        <p class="eyebrow">မောင်သီဟ <span class="couple-heart" aria-label="နှင့်">✦</span> မေသွန်းရတီ</p>
+      </section>
+
+      <section class="travel section-pad" id="travel">
+        <div class="travel-copy">
+          <p class="eyebrow">တွေ့ဆုံမည့်နေရာ</p>
+          <h2>မင်္ဂလာနေ့လေးသို့<br><em>ကြွရောက်ရန်</em></h2>
+          <p>မင်္ဂလာဧည့်ခံပွဲကို Inya Lake Hotel တွင် ကျင်းပမည်ဖြစ်ပါသည်။ ရန်ကုန်မြို့ အင်းယားကန်အနီးရှိ အခမ်းအနားနေရာသို့ အချိန်မီ ကြွရောက်ပေးပါရန်။</p>
+          <div class="travel-note">
+            <span class="travel-note-icon" aria-hidden="true">✧</span>
+            <p><strong>ပွဲကျင်းပမည့်နေရာ</strong><br>Inya Lake Hotel, Yangon</p>
+          </div>
+          <div class="travel-note">
+            <span class="travel-note-icon" aria-hidden="true">✧</span>
+            <p><strong>ဝတ်စားဆင်ယင်မှု</strong><br>သပ်ရပ်လှပသော မင်္ဂလာဝတ်စုံ သို့မဟုတ် မြန်မာ့ရိုးရာဝတ်စုံဖြင့် ကြွရောက်နိုင်ပါသည်။</p>
+          </div>
+          <a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=Inya+Lake+Hotel+Yangon" target="_blank" rel="noopener noreferrer">မြေပုံတွင် နေရာကြည့်ရန် <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="travel-image image-frame">
+          <img src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="ပန်းများနှင့် မီးရောင်များဖြင့် ပြင်ဆင်ထားသော ဧည့်ခံပွဲနေရာ" loading="lazy">
+          <span class="image-caption">Inya Lake Hotel · Yangon</span>
+        </div>
+      </section>
+
+      <section class="rsvp section-pad" id="rsvp">
+        <div class="rsvp-inner">
+          <p class="eyebrow">တက်ရောက်နိုင်မည်ကို ပြန်ကြားပေးပါ</p>
+          <h2><em>သင်တို့ကို တွေ့ဆုံရမည်ဟု မျှော်လင့်ပါသည်</em></h2>
+          <p class="rsvp-intro">၂၀၂၇ ခုနှစ်၊ မေလ ၁ ရက်နေ့ နောက်ဆုံးထား၍ ပြန်ကြားပေးပါရန်။<br>မိသားစုနှင့်အတူ တက်ရောက်မည့် ဧည့်သည်အရေအတွက်ကိုလည်း ဖြည့်စွက်ပေးပါ။</p>
+          <form id="rsvp-form" action="https://docs.google.com/forms/d/e/REPLACE_WITH_YOUR_FORM_ID/formResponse" method="post" target="google-form-response">
+            <input id="google-name" type="hidden" name="entry.REPLACE_NAME">
+            <input id="google-phone" type="hidden" name="entry.REPLACE_PHONE">
+            <input id="google-attendance" type="hidden" name="entry.REPLACE_ATTENDANCE">
+            <input id="google-guests" type="hidden" name="entry.REPLACE_GUEST_COUNT">
+            <input id="google-wishes" type="hidden" name="entry.REPLACE_WISHES">
+            <div class="form-row">
+              <label for="guest-name">အမည်</label>
+              <input id="guest-name" type="text" autocomplete="name" placeholder="အမည်အပြည့်အစုံ" required>
+            </div>
+            <div class="form-row">
+              <label for="guest-phone">ဖုန်းနံပါတ်</label>
+              <input id="guest-phone" type="tel" autocomplete="tel" placeholder="ဖုန်းနံပါတ်" required>
+            </div>
+            <fieldset class="form-row attendance-fieldset">
+              <legend>တက်ရောက်နိုင်ပါမည်လား</legend>
+              <label class="radio-option"><input type="radio" name="attendance" value="attending" required> <span>ဝမ်းမြောက်စွာ တက်ရောက်ပါမည်</span></label>
+              <label class="radio-option"><input type="radio" name="attendance" value="not-attending"> <span>ဝမ်းနည်းစွာ မတက်ရောက်နိုင်ပါ</span></label>
+            </fieldset>
+            <div class="form-row">
+              <label for="guest-count">တက်ရောက်မည့် ဧည့်သည်အရေအတွက်</label>
+              <select id="guest-count" disabled>
+                <option value="guest-1">ဧည့်သည် ၁ ဦး</option>
+                <option value="guest-2">ဧည့်သည် ၂ ဦး</option>
+                <option value="guest-3">ဧည့်သည် ၃ ဦး</option>
+                <option value="guest-4">ဧည့်သည် ၄ ဦး</option>
+              </select>
+            </div>
+            <div class="form-row">
+              <label for="guest-wishes">ဆုတောင်းစကား <span class="optional">(ရွေးချယ်နိုင်ပါသည်)</span></label>
+              <textarea id="guest-wishes" rows="3" placeholder="ဆုတောင်းစကား ရေးသားပေးပါ"></textarea>
+            </div>
+            <button class="button button-dark" type="submit">ပြန်ကြားချက် ပေးပို့ရန် <span aria-hidden="true">↗</span></button>
+          </form>
+          <section class="gift-section" aria-labelledby="gift-title">
+            <p class="eyebrow">မေတ္တာလက်ဖွဲ့</p>
+            <h3 id="gift-title">လက်ဖွဲ့ပေးပို့လိုပါက</h3>
+            <p class="gift-intro">သင်နှစ်သက်ရာ ဝန်ဆောင်မှုကို ရွေးချယ်ပါ။ နမူနာ QR ပုံများကို မိမိ၏ လက်ခံရရှိမည့် QR ကုဒ်ဖြင့် အစားထိုးပါ။</p>
+            <div class="gift-carousel" id="gift-carousel" role="group" aria-label="လက်ဖွဲ့ငွေ ပေးပို့ရန် QR ကုဒ်များ">
+              <div class="gift-slide" data-gift-slide role="group" aria-roledescription="slide" aria-label="၁ / ၃">
+                <p class="gift-provider">KBZPay</p>
+                <img src="assets/images/qr-placeholder.svg" alt="နမူနာ KBZPay QR ပုံ — အမှန်တကယ် QR ဖြင့် အစားထိုးရန်" loading="lazy">
+              </div>
+              <div class="gift-slide" data-gift-slide role="group" aria-roledescription="slide" aria-label="၂ / ၃" hidden>
+                <p class="gift-provider">AYA Pay</p>
+                <img src="assets/images/qr-placeholder.svg" alt="နမူနာ AYA Pay QR ပုံ — အမှန်တကယ် QR ဖြင့် အစားထိုးရန်" loading="lazy">
+              </div>
+              <div class="gift-slide" data-gift-slide role="group" aria-roledescription="slide" aria-label="၃ / ၃" hidden>
+                <p class="gift-provider">WavePay</p>
+                <img src="assets/images/qr-placeholder.svg" alt="နမူနာ WavePay QR ပုံ — အမှန်တကယ် QR ဖြင့် အစားထိုးရန်" loading="lazy">
+              </div>
+              <div class="gift-carousel-controls">
+                <button class="gift-carousel-arrow" type="button" data-gift-previous aria-label="ယခင် QR ကုဒ်">‹</button>
+                <span class="gift-slide-status" id="gift-slide-status" aria-live="polite" aria-atomic="true">၁ / ၃</span>
+                <button class="gift-carousel-arrow" type="button" data-gift-next aria-label="နောက် QR ကုဒ်">›</button>
+              </div>
+              <div class="gift-carousel-dots" role="group" aria-label="QR ကုဒ် ရွေးချယ်ရန်">
+                <button type="button" data-gift-dot aria-label="KBZPay QR ကုဒ်ကို ကြည့်ရန်" aria-current="true"></button>
+                <button type="button" data-gift-dot aria-label="AYA Pay QR ကုဒ်ကို ကြည့်ရန်" aria-current="false"></button>
+                <button type="button" data-gift-dot aria-label="WavePay QR ကုဒ်ကို ကြည့်ရန်" aria-current="false"></button>
+              </div>
+            </div>
+          </section>
+          <p class="form-message" id="rsvp-thank-you" role="status" tabindex="-1" hidden>ပြန်ကြားချက်ပေးပို့မှုအတွက် ကျေးဇူးတင်ပါသည်။ မင်္ဂလာနေ့တွင် တွေ့ဆုံကြပါစို့။</p>
+          <iframe name="google-form-response" title="Google Form ပြန်ကြားချက်ပေးပို့မှု" hidden></iframe>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="wordmark footer-mark" href="#home">သီဟ <span>×</span> သွန်း</a>
+      <p>ပျော်ရွှင်မှုအပြည့်နဲ့ ညနေခင်းလေးမှာ တွေ့ဆုံကြပါစို့။</p>
+      <p class="footer-date">၂၀၂၇ ခုနှစ်၊ မေလ ၂၂ ရက် <span>·</span> ရန်ကုန်မြို့</p>
+    </footer>
+    <audio id="wedding-song" src="assets/audio/wedding%20song.mp3" preload="auto"></audio>
+  </body>
+</html>
