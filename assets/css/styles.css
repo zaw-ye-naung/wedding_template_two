@@ -640,13 +640,6 @@ body.invitation-closed main > .invitation-intro { visibility: visible; }
 .folio::before { width: 150px; height: 118px; background: radial-gradient(circle at 14% 48%, #fff8df 0 1px, transparent 2px), radial-gradient(circle at 28% 22%, rgba(176,154,104,.95) 0 1.5px, transparent 2.5px), radial-gradient(circle at 37% 76%, #fff8df 0 1px, transparent 2px), radial-gradient(circle at 64% 18%, rgba(176,154,104,.9) 0 1.5px, transparent 2.5px), radial-gradient(circle at 73% 68%, #fff8df 0 1px, transparent 2px), radial-gradient(circle at 88% 40%, rgba(176,154,104,.9) 0 1.5px, transparent 2.5px); }
 .folio::after { width: 94px; height: 94px; background: radial-gradient(circle, rgba(255,253,248,.92), rgba(212,196,155,.4) 24%, rgba(212,196,155,.08) 58%, transparent 72%); }
 .folio-book { position: relative; width: 100%; height: 100%; transform-style: preserve-3d; }
-.folio-interior { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; overflow: hidden; padding: 22px clamp(22px, 6vw, 56px); border: 1px solid var(--gold); outline: 1px solid rgba(176,154,104,.42); outline-offset: 6px; background: #fffdf8; box-shadow: inset 12px 0 18px -18px rgba(41,55,47,.65); text-align: center; }
-.folio-interior::before { position: absolute; inset: 12px; border: 1px solid rgba(176,154,104,.46); content: ""; pointer-events: none; }
-.folio-interior::after { position: absolute; top: -35%; bottom: -35%; left: -45%; width: 28%; transform: translateX(-120%) rotate(18deg); background: linear-gradient(90deg, transparent, rgba(255,255,255,.82), rgba(212,196,155,.34), transparent); content: ""; opacity: 0; pointer-events: none; }
-.folio-interior > .eyebrow { margin: 0; color: var(--gold); font-size: 10px; }
-.folio-interior h2 { margin: 0; font-family: var(--serif); font-size: clamp(24px, 4vw, 34px); font-weight: 400; line-height: 1.65; }
-.intro-ornament { display: block; margin: 2px 0 0; color: var(--gold); font-family: var(--serif); font-size: 28px; line-height: 1.2; }
-.folio-interior .intro-names { margin-top: 6px; }
 .intro-names { margin: 14px 0 0; color: var(--forest); font-family: var(--serif); font-size: clamp(20px, 4vw, 26px); }
 .intro-names span { display: block; color: var(--gold); font-size: 12px; }
 .intro-rule { display: flex; align-items: center; justify-content: center; gap: 12px; margin: 8px auto 5px; color: var(--gold); }
@@ -689,7 +682,6 @@ body.invitation-closed main > .invitation-intro { visibility: visible; }
 .folio.is-opening .folio-bow-loop-right { animation: bow-loop-right-release .56s cubic-bezier(.16,1,.3,1) .04s both; }
 .folio.is-opening .folio-bow-knot { animation: bow-knot-release .38s cubic-bezier(.16,1,.3,1) both; }
 .folio.is-opening .folio-cover { transform: rotateY(158deg); box-shadow: none; }
-.folio.is-opening .folio-interior::after { animation: folio-page-glint .72s ease-out .62s both; }
 .intro-hint { margin: 20px 0 0; color: var(--ink-soft); font-size: 11px; }
 
 .hero { position: relative; display: grid; min-height: max(700px, 100vh); min-height: max(700px, 100svh); min-height: max(700px, 100dvh); grid-template-columns: minmax(0, 1fr) minmax(300px, .82fr); align-items: center; justify-items: stretch; gap: clamp(32px, 7vw, 100px); overflow: hidden; padding: 110px max(9%, calc((100% - 1120px) / 2)) 90px; background: var(--forest); color: var(--paper); text-align: left; }
@@ -865,7 +857,6 @@ h2 em { color: var(--forest); font-style: normal; }
 @media (max-width: 420px) {
   .folio { width: 100%; }
   .folio-cover-copy { inset-inline: 19px; }
-  .folio-interior { padding-inline: 18px; }
   .hero { padding-inline: 24px; }
   .hero h1 { font-size: clamp(34px, 10vw, 43px); }
   .hero-visual { width: 82%; min-height: 290px; }
@@ -882,7 +873,6 @@ h2 em { color: var(--forest); font-style: normal; }
   .invitation-intro { overflow-y: auto; padding-block: 24px; }
   .folio { height: min(330px, 58vh); min-height: 280px; }
   .folio-cover-copy { inset-block: 25px 78px; }
-  .intro-ornament { font-size: 28px; }
   .intro-date { margin-bottom: 12px; }
   .hero { min-height: 680px; }
 }
@@ -897,7 +887,6 @@ h2 em { color: var(--forest); font-style: normal; }
 @keyframes bow-knot-release { 0% { transform: scale(1) rotate(0); opacity: 1; } 35% { transform: scale(1.25) rotate(20deg); opacity: 1; } 100% { transform: translateY(21px) scale(.12) rotate(155deg); opacity: 0; } }
 @keyframes folio-spark-burst { 0% { transform: translate(-50%, -50%) scale(.25) rotate(-12deg); opacity: 0; } 24% { opacity: 1; } 100% { transform: translate(-50%, -50%) scale(1.25) rotate(14deg); opacity: 0; } }
 @keyframes folio-gold-flash { 0% { transform: translate(-50%, -50%) scale(.3); opacity: 0; } 28% { opacity: .9; } 100% { transform: translate(-50%, -50%) scale(1.55); opacity: 0; } }
-@keyframes folio-page-glint { 0% { transform: translateX(-120%) rotate(18deg); opacity: 0; } 28% { opacity: .88; } 100% { transform: translateX(560%) rotate(18deg); opacity: 0; } }
 @keyframes sticker-drift { 0%, 100% { transform: translateY(0) rotate(-2deg); } 50% { transform: translateY(-7px) rotate(2deg); } }
 @keyframes hero-photo-breathe { from { object-position: 48% center; filter: saturate(.76); } to { object-position: 52% center; filter: saturate(.94); } }
 @keyframes memory-reveal { from { opacity: .7; transform: scale(1.045); filter: sepia(.12); } to { opacity: 1; transform: scale(1); filter: sepia(0); } }
@@ -910,7 +899,7 @@ h2 em { color: var(--forest); font-style: normal; }
   html { scroll-behavior: auto; }
   .folio, .folio::before, .folio::after, .folio-cover, .folio-ribbon, .folio-bow, .folio-bow-loop,
   .folio-bow-knot, .folio-bow::before, .folio-bow::after, .folio-ribbon::before, .folio-ribbon::after,
-  .folio-interior::after, .invitation-open #home,
+  .invitation-open #home,
   .invitation-open .hero-content, .invitation-open .hero-visual, .invitation-open .hero-visual img,
   .hero-sticker, .scroll-cue span, .story-slide:not([hidden]) img, .gift-slide:not([hidden]), .quote-mark {
     animation: none !important;

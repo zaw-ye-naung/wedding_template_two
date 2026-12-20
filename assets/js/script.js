@@ -32,7 +32,6 @@ updateCountdown();
 window.setInterval(updateCountdown, 1000);
 
 const invitationFolio = document.querySelector("#invitation-folio");
-const folioInterior = invitationFolio.querySelector(".folio-interior");
 const openInvitationButton = document.querySelector("#open-invitation");
 const invitationStatus = document.querySelector("#invitation-status");
 const invitationIntro = document.querySelector(".invitation-intro");
@@ -55,6 +54,7 @@ weddingSong.addEventListener("ended", () => window.clearInterval(weddingSongFade
 const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
 const pageTrack = document.querySelector("#page-track");
 const bookPages = [...pageTrack.querySelectorAll(":scope > section:not(.invitation-intro), :scope > .site-footer")];
+const giftsPageIndex = bookPages.findIndex((page) => page.id === "gifts");
 const pageContents = bookPages.map((page) => page.querySelector(":scope > .page-content"));
 const previousPageButton = document.querySelector("[data-page-previous]");
 const nextPageButton = document.querySelector("[data-page-next]");
@@ -305,7 +305,6 @@ openInvitationButton.addEventListener("click", () => {
 
   openInvitationButton.disabled = true;
   invitationStatus.textContent = "ဖဲကြိုးကို ဖြည်ပြီး ဖိတ်စာကို ဖွင့်နေပါသည်";
-  folioInterior.setAttribute("aria-hidden", "false");
   invitationFolio.classList.add("is-opening");
 
   weddingSong.play().then(() => {
@@ -493,5 +492,5 @@ rsvpForm.addEventListener("submit", () => {
 
   rsvpForm.hidden = true;
   rsvpThankYou.hidden = false;
-  rsvpThankYou.focus();
+  turnToPage(giftsPageIndex, bookPages[giftsPageIndex]);
 });

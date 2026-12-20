@@ -1,5 +1,5 @@
-const ADMIN_USERNAME = "planner";
-const ADMIN_PASSWORD = "garden2027";
+const ADMIN_USERNAME = "admin";
+const ADMIN_PASSWORD = "123";
 
 const loginForm = document.querySelector("#responses-login");
 const usernameInput = document.querySelector("#responses-username");
