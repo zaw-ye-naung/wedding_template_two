@@ -15,4 +15,18 @@ if (activeTheme) {
   themeStylesheet.href = activeTheme.stylesheet;
   document.head.append(themeStylesheet);
   document.querySelector('meta[name="theme-color"]').content = activeTheme.color;
+
+  const updateThemeLinks = () => {
+    document.querySelectorAll("[data-theme-link]").forEach((link) => {
+      const url = new URL(link.href, window.location.href);
+      url.searchParams.set("theme", selectedTheme);
+      link.href = url.href;
+    });
+  };
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", updateThemeLinks, { once: true });
+  } else {
+    updateThemeLinks();
+  }
 }
