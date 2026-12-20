@@ -1,0 +1,47 @@
+:root {
+  color-scheme: light;
+  --paper: #fbfcfe;
+  --paper-deep: #eef3f8;
+  --ink: #1b2d42;
+  --ink-soft: #617286;
+  --forest: #365f8c;
+  --gold: #9eb4ca;
+  --line: #d3deea;
+  --menu-surface: rgba(251,252,254,.98);
+  --nav-action-surface: #edf3f9;
+  --closed-menu-surface: rgba(251,252,254,.94);
+  --closed-menu-border: rgba(54,95,140,.34);
+  --cover-background: radial-gradient(ellipse at 50% 40%,#fbfcfe,#e4ebf3);
+  --cover-sparkle-one: rgba(158,180,202,.22);
+  --cover-sparkle-two: rgba(54,95,140,.14);
+  --cover-sparkle-three: rgba(158,180,202,.2);
+  --cover-paper: #fbfcfe;
+  --cover-gradient: linear-gradient(110deg,#e6edf5,#fbfcfe 38%,#edf3f8);
+  --ribbon-edge: rgba(205,220,235,.9);
+  --ribbon-gradient: linear-gradient(90deg,#223d5b,#53779a 48%,#294767);
+  --ribbon-tail-gradient: linear-gradient(135deg,#6484a5,#294767);
+  --ribbon-loop-border: #cfdeec;
+  --ribbon-loop-gradient: linear-gradient(135deg,#8da9c3,#3d648c);
+  --ribbon-knot-border: #e4edf5;
+  --ribbon-knot-gradient: radial-gradient(circle at 32% 28%,#f2f7fc,#9eb4ca 58%,#637e9a);
+  --page-texture: rgba(54,95,140,.045);
+  --page-edge: rgba(39,66,96,.025);
+  --page-hero-surface: #e9f0f7;
+  --page-story-surface: #e7eef6;
+  --page-details-surface: #f3f6fa;
+  --page-quote-surface: #e2ebf5;
+  --panel-surface: rgba(251,252,254,.9);
+  --panel-soft-surface: rgba(251,252,254,.78);
+  --detail-card-border: rgba(54,95,140,.22);
+  --detail-card-surface: rgba(237,243,249,.86);
+  --control-border: #c7d4e2;
+  --control-placeholder: #75869a;
+  --accent-shadow: rgba(54,95,140,.14);
+  --message-surface: #e7eef6;
+  --gift-dot: #aabbd0;
+  --gift-dot-shadow: rgba(54,95,140,.17);
+  --page-control-border: rgba(54,95,140,.3);
+  --page-control-surface: rgba(251,252,254,.97);
+}
+
+.folio-cover::before, .page-panel::before, .page-content-gifts .gift-section::before { filter: hue-rotate(165deg) saturate(.6); }
