@@ -69,8 +69,11 @@ function fitBookPages() {
   const content = pageContents[currentPageIndex];
   if (!page || !content || document.body.classList.contains("invitation-closed")) return;
 
+  const fitTarget = content.querySelector(".page-panel-fit-content") || content;
   content.style.setProperty("--page-offset-y", "0px");
   content.style.setProperty("--page-scale", "1");
+  fitTarget.style.setProperty("--fit-offset-y", "0px");
+  fitTarget.style.setProperty("--fit-scale", "1");
 
   const pageBounds = pageTrack.getBoundingClientRect();
   const controlsBounds = document.querySelector(".page-turn-controls").getBoundingClientRect();
@@ -80,10 +83,11 @@ function fitBookPages() {
     top: pageBounds.top + 22,
     bottom: Math.min(pageBounds.bottom - 22, controlsBounds.top - 12),
   };
-  const centerX = (pageBounds.left + pageBounds.right) / 2;
-  const centerY = (pageBounds.top + pageBounds.bottom) / 2;
+  const fitBounds = fitTarget.getBoundingClientRect();
+  const centerX = (fitBounds.left + fitBounds.right) / 2;
+  const centerY = (fitBounds.top + fitBounds.bottom) / 2;
   const safeCenterY = (safeBounds.top + safeBounds.bottom) / 2;
-  const visibleElements = [...content.querySelectorAll("*")].filter((element) => {
+  const visibleElements = [...fitTarget.querySelectorAll("*")].filter((element) => {
     const style = window.getComputedStyle(element);
     if (element.hidden || style.display === "none" || style.visibility === "hidden") return false;
 
@@ -121,8 +125,13 @@ function fitBookPages() {
     fitScale(safeBounds.bottom - safeCenterY, contentBounds.bottom - contentCenterY),
   );
   const offsetY = safeCenterY - centerY - scale * (contentCenterY - centerY);
-  content.style.setProperty("--page-offset-y", `${offsetY}px`);
-  content.style.setProperty("--page-scale", String(scale));
+  if (fitTarget === content) {
+    content.style.setProperty("--page-offset-y", `${offsetY}px`);
+    content.style.setProperty("--page-scale", String(scale));
+  } else {
+    fitTarget.style.setProperty("--fit-offset-y", `${offsetY}px`);
+    fitTarget.style.setProperty("--fit-scale", String(scale));
+  }
 }
 
 bookPages[0].addEventListener("animationend", (event) => {
