@@ -1,6 +1,6 @@
 const invitationThemes = {
   one: { stylesheet: "assets/css/responsive.theme_one.css", color: "#fffaf8" },
-  two: { stylesheet: "assets/css/responsive.theme_two.css", color: "#fffaf6" },
+  two: { stylesheet: "assets/css/responsive.theme_two.css", color: "#f8f8f9" },
   three: { stylesheet: "assets/css/responsive.theme_three.css", color: "#fbfcfe" },
 };
 
