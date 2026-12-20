@@ -279,7 +279,7 @@ function preparePageReveals() {
   if (prefersReducedMotion.matches) return;
 
   const revealTargets = document.querySelectorAll(
-    ".page-content-welcome > *, .countdown-item, .story-image, .story-copy > *, .section-heading > *, .detail-card, .page-content-quote > *, .travel-copy > *, .travel-note, .travel-image, .rsvp-inner > *, #rsvp-form > .form-row, #rsvp-form > .button, .gift-section > *, .gift-slide, .gift-carousel-controls, .gift-carousel-dots, .page-content-footer > *",
+    ".hero-content > *:not(br), .page-content-welcome > *, .countdown-item, .story-image, .story-copy > *, .section-heading > *, .detail-card, .page-content-quote > *, .travel-copy > *, .travel-note, .travel-image, .rsvp-inner > *, #rsvp-form > .form-row, #rsvp-form > .button, .gift-section > *, .gift-slide, .gift-carousel-controls, .gift-carousel-dots, .page-content-footer > *",
   );
 
   const revealIndexes = new Map();
